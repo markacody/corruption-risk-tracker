@@ -1,0 +1,104 @@
+# ---- Project: data, secrets & provenance ----
+# Raw source documents and API pulls are retained for audit but not committed.
+data/
+raw/
+cache/
+exports/
+*.pdf
+*.xls
+*.xlsx
+*.env
+.env
+.env.*
+secrets/
+credentials.json
+api_keys.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+.hypothesis/
+
+# Type checking / linting
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Jupyter (notebooks likely used for analysis/eval)
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Data science artifacts
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+models/
+*.pkl
+*.joblib
+
+# Tooling
+.python-version
+pip-log.txt
+
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# ---- Editors / IDEs ----
+.idea/
+*.swp
+*.swo
+*~
+# .vscode/ intentionally not ignored — shared across machines
